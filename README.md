@@ -6,6 +6,9 @@ Visual-inspection assistant: classical CV engine (Task 1), CNN freshness classif
     pip install -r requirements.txt
 Dataset: https://github.com/zijianchen98/Fruit-freshness-detection-dataset (download and unzip).
 
+## Trained model
+Download `fruitnet.pt` from https://drive.google.com/file/d/16O7Z3wV2KEQObZaK8FfHAx3JzlTEzw3E/view?usp=sharing and place it at `models/fruitnet.pt` (create the `models` folder). The app needs it for classification.
+
 ## Reproduce
     python -m dl.data_pipeline <dataset_dir> outputs/cache      # ingest, clean, crop, split, cache
     python scripts/run_task1.py --data <dataset_dir>            # calibration / filtering / features / measure figures
